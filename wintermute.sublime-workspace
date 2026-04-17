@@ -1,0 +1,1140 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"Wint",
+				"Wintermute"
+			],
+			[
+				"proxy",
+				"proxy_port"
+			],
+			[
+				"prox",
+				"proxy_port"
+			],
+			[
+				"test",
+				"test_real"
+			],
+			[
+				"Winter",
+				"Wintermute"
+			],
+			[
+				"type",
+				"typename"
+			],
+			[
+				"get",
+				"getName"
+			],
+			[
+				"uniq",
+				"unique_ptr"
+			],
+			[
+				"ty",
+				"typename"
+			],
+			[
+				"create",
+				"create_tun_only_config"
+			],
+			[
+				"Imag",
+				"ImageView"
+			],
+			[
+				"set",
+				"set_color"
+			],
+			[
+				"stb",
+				"stb_image.h\""
+			],
+			[
+				"colo",
+				"text_color"
+			],
+			[
+				"swit",
+				"switch_to_scene"
+			],
+			[
+				"sce",
+				"scene_data"
+			],
+			[
+				"btn",
+				"btn_text"
+			],
+			[
+				"Sce",
+				"SceneData"
+			],
+			[
+				"m_cur",
+				"m_currentScene"
+			],
+			[
+				"Lay",
+				"GridLayout"
+			],
+			[
+				"scen",
+				"scene_row"
+			],
+			[
+				"scene",
+				"scene_row"
+			],
+			[
+				"m",
+				"m_sceneExplorer"
+			],
+			[
+				"resize",
+				"resize_event"
+			],
+			[
+				"par",
+				"parent"
+			],
+			[
+				"FA_WIND",
+				"FA_WINDOW_CLOSE"
+			],
+			[
+				"add",
+				"add_child"
+			],
+			[
+				"Pop",
+				"PopupButton"
+			],
+			[
+				"but",
+				"PopupButton"
+			],
+			[
+				"nano",
+				"nanogui"
+			],
+			[
+				"FA_CROSS",
+				"FA_CROSSHAIRS"
+			],
+			[
+				"cont",
+				"contentScaleY"
+			]
+		]
+	},
+	"buffers":
+	[
+	],
+	"build_system": "Default",
+	"build_system_choices":
+	[
+		[
+			[
+				[
+					"Default",
+					""
+				],
+				[
+					"Default",
+					"vtt"
+				],
+				[
+					"Default",
+					"Run: vtt"
+				],
+				[
+					"Default",
+					"Run under GDB: vtt"
+				],
+				[
+					"Default",
+					"ctest"
+				],
+				[
+					"Packages/C++/C++ Single File.sublime-build",
+					""
+				],
+				[
+					"Packages/C++/C++ Single File.sublime-build",
+					"Run"
+				]
+			],
+			[
+				"Default",
+				"Run: vtt"
+			]
+		],
+		[
+			[
+				[
+					"Default",
+					""
+				],
+				[
+					"Default",
+					"wintermute"
+				],
+				[
+					"Default",
+					"Run: wintermute"
+				],
+				[
+					"Default",
+					"Run under GDB: wintermute"
+				],
+				[
+					"Default",
+					"ctest"
+				],
+				[
+					"Packages/C++/C++ Single File.sublime-build",
+					""
+				],
+				[
+					"Packages/C++/C++ Single File.sublime-build",
+					"Run"
+				]
+			],
+			[
+				"Default",
+				"Run: wintermute"
+			]
+		]
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"python",
+				"Set Syntax: Python"
+			],
+			[
+				"editor",
+				"Set Syntax: EditorConfig"
+			],
+			[
+				"install",
+				"Package Control: Install Package"
+			],
+			[
+				"insta",
+				"Package Control: Install Package"
+			],
+			[
+				"instal",
+				"Package Control: Install Package"
+			],
+			[
+				"disab",
+				"Package Control: Disable Package"
+			],
+			[
+				"ins",
+				"Package Control: Install Package"
+			],
+			[
+				"inst",
+				"Package Control: Install Package"
+			],
+			[
+				"packa",
+				"Package Control: Remove Package"
+			],
+			[
+				"lint",
+				"LSP: Enable Language Server in Project"
+			],
+			[
+				"select model",
+				"OpenAI: Chat Model Select"
+			],
+			[
+				"model",
+				"OpenAI: Chat Model Select"
+			],
+			[
+				"build",
+				"Build With: Default - Run: wintermute"
+			],
+			[
+				"merm",
+				"Build With: Mermaid"
+			],
+			[
+				"mermai",
+				"Build With: Mermaid"
+			],
+			[
+				"mode",
+				"OpenAI: Chat Select Mode"
+			],
+			[
+				"open",
+				"OpenAI: Chat Select Mode"
+			],
+			[
+				"opena ",
+				"OpenAI: Chat Model Select"
+			],
+			[
+				"openai",
+				"OpenAI: Chat Select Mode"
+			],
+			[
+				"show ",
+				"OpenAI: Show All Selected Sheets"
+			],
+			[
+				"mode ",
+				"OpenAI: Chat Select Mode"
+			],
+			[
+				"show all",
+				"OpenAI: Show All Selected Sheets"
+			],
+			[
+				"open in tab",
+				"OpenAI: Open in Tab"
+			],
+			[
+				"contex",
+				"OpenAI: Add Sheets to Context"
+			],
+			[
+				"openai: t",
+				"OpenAI: Open in Tab"
+			],
+			[
+				"tab",
+				"OpenAI: Open in Tab"
+			],
+			[
+				"Openai",
+				"OpenAI: Chat Select Mode"
+			],
+			[
+				"OpenAI",
+				"OpenAI: Chat Select Mode"
+			],
+			[
+				"show all s",
+				"OpenAI: Show All Selected Sheets"
+			],
+			[
+				"chat mod",
+				"OpenAI: Chat Model Select"
+			],
+			[
+				"openai add",
+				"OpenAI: Add Sheets to Context"
+			],
+			[
+				"chat ",
+				"OpenAI: Chat Model Select"
+			],
+			[
+				"chat",
+				"OpenAI: Chat Model Select"
+			],
+			[
+				"Open Ai",
+				"OpenAI: Open in Tab"
+			],
+			[
+				"ope",
+				"OpenAI: Chat Select Mode"
+			],
+			[
+				"Open",
+				"OpenAI: Chat Model Select"
+			],
+			[
+				"messae",
+				"OpenAI: New Message"
+			],
+			[
+				"reset hi",
+				"OpenAI: Reset Chat History"
+			],
+			[
+				"messa",
+				"OpenAI: New Message"
+			],
+			[
+				"context",
+				"OpenAI: Add Sheets to Context"
+			],
+			[
+				"message",
+				"OpenAI: New Message"
+			],
+			[
+				"reset chat",
+				"OpenAI: Reset Chat History"
+			],
+			[
+				"refresh cha",
+				"OpenAI: Refresh Chat"
+			],
+			[
+				"reset",
+				"OpenAI: Refresh Chat"
+			],
+			[
+				"refresh",
+				"OpenAI: Refresh Chat"
+			],
+			[
+				"openai ",
+				"OpenAI: Chat Model Select"
+			],
+			[
+				"openai:",
+				"OpenAI: Chat Model Select"
+			],
+			[
+				"opena",
+				"OpenAI: Show All Selected Sheets"
+			],
+			[
+				"Ope",
+				"OpenAI: Reset Chat History"
+			],
+			[
+				"clear",
+				"Bookmarks: Clear All"
+			],
+			[
+				"opneai ",
+				"OpenAI: New Message"
+			],
+			[
+				"refres",
+				"OpenAI: Refresh Chat"
+			],
+			[
+				"in",
+				"Package Control: Install Package"
+			],
+			[
+				"remove",
+				"Package Control: Remove Package"
+			],
+			[
+				"ask",
+				"Yollama: Ask about file or selection"
+			],
+			[
+				"rem",
+				"Package Control: Remove Package"
+			],
+			[
+				"packe",
+				"Package Control: Enable Package"
+			],
+			[
+				"enab",
+				"Package Control: Enable Package"
+			],
+			[
+				"repo",
+				"Package Control: Add Repository"
+			],
+			[
+				"insal",
+				"Package Control: Install Package"
+			],
+			[
+				"par",
+				"Package Control: Add Repository"
+			],
+			[
+				"pa",
+				"Package Control: Install Package"
+			],
+			[
+				"copilot si",
+				"Copilot: Sign Out"
+			],
+			[
+				"copilot",
+				"Copilot: Check Status"
+			],
+			[
+				"pac",
+				"Package Control: Install Package"
+			],
+			[
+				"tests",
+				"Build With: Tests"
+			],
+			[
+				"packag",
+				"Package Control: List Packages"
+			],
+			[
+				"disabe",
+				"Package Control: Disable Package"
+			],
+			[
+				"cop",
+				"Copilot: Chat"
+			],
+			[
+				"Cmake",
+				"CMakeBuilder: Clear Cache"
+			],
+			[
+				"cmak",
+				"CMakeBuilder: Configure"
+			],
+			[
+				"copi",
+				"Copilot: Chat"
+			],
+			[
+				"chat p",
+				"Copilot: Check Status"
+			],
+			[
+				"explai",
+				"Copilot: Explain"
+			],
+			[
+				"co",
+				"Copilot: Chat"
+			],
+			[
+				"conte",
+				"Ollama: Add Context"
+			],
+			[
+				"copiloc",
+				"Copilot: Chat"
+			],
+			[
+				"copil",
+				"Copilot: Chat"
+			],
+			[
+				"enabl",
+				"Package Control: Enable Package"
+			],
+			[
+				"outp",
+				"Ollama: Toggle Output Panel"
+			],
+			[
+				"out",
+				"Ollama: Toggle Output Panel"
+			],
+			[
+				"olla",
+				"Ollama: Ask Prompt"
+			],
+			[
+				"ollama",
+				"Ollama: Add Context"
+			],
+			[
+				"ollama:",
+				"Ollama: Settings"
+			],
+			[
+				"enable ",
+				"Package Control: Enable Package"
+			],
+			[
+				"disabl",
+				"Package Control: Disable Package"
+			],
+			[
+				"Cop",
+				"Copilot: Get Panel Completions"
+			],
+			[
+				"Co",
+				"Copilot: Chat"
+			],
+			[
+				"enable",
+				"Package Control: Enable Package"
+			],
+			[
+				"openAI",
+				"Preferences: OpenAI Settings"
+			],
+			[
+				"intall",
+				"Package Control: Install Package"
+			],
+			[
+				"repos",
+				"Package Control: Add Repository"
+			],
+			[
+				"disabel",
+				"Package Control: Disable Package"
+			],
+			[
+				"cancel",
+				"Ollama: Cancel Request"
+			],
+			[
+				"output",
+				"Ollama: Toggle Output Panel"
+			],
+			[
+				"oll",
+				"Ollama: Ask Prompt"
+			],
+			[
+				"reposi",
+				"Package Control: Add Repository"
+			],
+			[
+				"install ",
+				"Package Control: Install Package"
+			],
+			[
+				"disable",
+				"Package Control: Disable Package"
+			],
+			[
+				"yoll",
+				"Yollama: Ask about file or selection"
+			],
+			[
+				"y",
+				"Yollama: Ask about file or selection"
+			],
+			[
+				"yollama",
+				"Yollama: Ask about file or selection"
+			],
+			[
+				"add repo",
+				"Package Control: Add Repository"
+			],
+			[
+				"tabnine",
+				"⌬ tabnine: Open Configuration"
+			],
+			[
+				"reposito",
+				"Package Control: Add Repository"
+			],
+			[
+				"package",
+				"Package Control: Remove Package"
+			],
+			[
+				"pieces",
+				"Pieces: Change LLM"
+			],
+			[
+				"format",
+				"LSP: Format File"
+			],
+			[
+				"toggle",
+				"Terminus: Toggle Panel"
+			],
+			[
+				"expla",
+				"Copilot: Explain"
+			],
+			[
+				"log",
+				"LSP: Toggle Log Panel"
+			],
+			[
+				"toggle pane",
+				"Terminus: Toggle Panel"
+			],
+			[
+				"terminu",
+				"Terminus: Toggle Panel"
+			],
+			[
+				"termin",
+				"Terminus: Toggle Panel"
+			],
+			[
+				"terminus",
+				"Terminus: Toggle Panel"
+			],
+			[
+				"console",
+				"Console Exec: Run"
+			],
+			[
+				"Install",
+				"Package Control: Install Package"
+			],
+			[
+				"LSP",
+				"LSP: Toggle Log Panel"
+			],
+			[
+				"lsp ",
+				"LSP: Run Code Lens"
+			],
+			[
+				"LSP rs",
+				"LSP: Restart Server"
+			],
+			[
+				"color theme",
+				"UI: Select Color Scheme"
+			],
+			[
+				"theme",
+				"UI: Select Theme"
+			],
+			[
+				"color",
+				"Nabla: Select Color Scheme"
+			],
+			[
+				"u",
+				"UI: Select Theme"
+			],
+			[
+				"select theme",
+				"UI: Select Theme"
+			],
+			[
+				"instlal",
+				"Package Control: Install Package"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 148.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/home/eslider/Petprojects/wintermute_python"
+	],
+	"file_history":
+	[
+		"/home/eslider/Petprojects/wintermute_python/.editorconfig",
+		"/home/eslider/Petprojects/wintermute_python/utils.py",
+		"/home/eslider/Petprojects/wintermute_python/.gitignore",
+		"/home/eslider/Petprojects/wintermute_python/.flake8",
+		"/home/eslider/Petprojects/wintermute_python/wintermute.py",
+		"/home/eslider/Petprojects/wintermute_python/logger.py",
+		"/home/eslider/Petprojects/wintermute_python/config.yaml",
+		"/home/eslider/Petprojects/wintermute_python/profile_manager.py",
+		"/home/eslider/Petprojects/wintermute_python/config_manager.py",
+		"/home/eslider/Petprojects/wintermute_python/__init__.py",
+		"/home/eslider/Petprojects/wintermute_python/config.example.yaml",
+		"/home/eslider/Petprojects/proxy_tunnel.py",
+		"/home/eslider/Petprojects/wintermute_python/venv/lib/python3.9/site-packages/pip/_internal/cache.py",
+		"/home/eslider/Petprojects/wintermute_python/venv/lib/python3.9/site-packages/setuptools/tests/test_core_metadata.py",
+		"/home/eslider/Petprojects/wintermute_python/network_setup.py",
+		"/home/eslider/Petprojects/wintermute/src/templates.cpp",
+		"/home/eslider/Petprojects/wintermute/src/main.cpp",
+		"/home/eslider/Petprojects/wintermute/build/CMakeCache.txt",
+		"/home/eslider/Petprojects/wintermute/build/wintermute",
+		"/home/eslider/Petprojects/wintermute/build/CMakeFiles/wintermute.dir/compiler_depend.internal",
+		"/home/eslider/Petprojects/wintermute/build/CMakeFiles/wintermute.dir/compiler_depend.make",
+		"/home/eslider/Petprojects/wintermute/build/CMakeFiles/wintermute.dir/src/main.cpp.o.d",
+		"/home/eslider/Petprojects/wintermute/CMakeLists.txt",
+		"/home/eslider/Petprojects/wintermute/.gitignore",
+		"/home/eslider/Petprojects/wintermute/wintermute.sublime-project",
+		"/home/eslider/Petprojects/wintermute/docs/Sequence Diagram.mermaid",
+		"/home/eslider/Downloads/UML.mermaid",
+		"/home/eslider/Petprojects/Throne/include/configs/sub/GroupUpdater.hpp",
+		"/home/eslider/Petprojects/Throne/src/configs/sub/GroupUpdater.cpp",
+		"/home/eslider/Petprojects/Throne/src/dataStore/Database.cpp",
+		"/home/eslider/Petprojects/Throne/include/api/RPC.h",
+		"/home/eslider/Petprojects/Throne/src/api/RPC.cpp",
+		"/home/eslider/Petprojects/wintermute/docs/notes.md",
+		"/home/eslider/Petprojects/Throne/include/dataStore/Database.hpp",
+		"/home/eslider/Petprojects/Throne/src/ui/mainwindow.cpp",
+		"/home/eslider/Petprojects/Throne/include/ui/mainwindow.h",
+		"/home/eslider/Petprojects/Throne/include/configs/common/Outbound.h",
+		"/home/eslider/Petprojects/wintermute/config.yaml",
+		"/home/eslider/Petprojects/Throne/src/configs/outbounds/shadowsocks.cpp",
+		"/home/eslider/Petprojects/Throne/include/configs/outbounds/shadowsocks.h",
+		"/home/eslider/Petprojects/org.kde.plasma.kpindex/contents/code/api.js",
+		"/home/eslider/Petprojects/org.kde.plasma.kpindex/contents/ui/main.qml",
+		"/home/eslider/Petprojects/org.kde.plasma.kpindex/metadata.json",
+		"/home/eslider/Petprojects/org.kde.plasma.kpindex/metadata.desktop",
+		"/home/eslider/Petprojects/wintermute/wintermute.py",
+		"/home/eslider/Petprojects/wintermute/healthcheck.py",
+		"/home/eslider/Petprojects/wintermute/proxy_tunnel.py",
+		"/home/eslider/Petprojects/wintermute/utils.py",
+		"/home/eslider/Petprojects/wintermute/wintermute_cli.py",
+		"/home/eslider/Petprojects/wintermute/profile_manager.py",
+		"/home/eslider/Petprojects/wintermute/wintermuted.py",
+		"/home/eslider/Petprojects/wintermute/config_manager.py",
+		"/home/eslider/Petprojects/wintermute/wintermute.service",
+		"/home/eslider/Petprojects/wintermute/demon.py",
+		"/home/eslider/Petprojects/wintermute/profiles.py",
+		"/home/eslider/Petprojects/wintermute/cli.py",
+		"/home/eslider/Petprojects/wintermute/config.py",
+		"/home/eslider/Petprojects/wintermute/fetcher.py",
+		"/home/eslider/Petprojects/wintermute/singbox-manager.service",
+		"/home/eslider/Petprojects/wintermute/profiles/DRAFTS.md",
+		"/home/eslider/Petprojects/wintermute/tests/test_config.py",
+		"/home/eslider/Petprojects/wintermute/config/validator.py",
+		"/home/eslider/Petprojects/wintermute/config/__init__.py",
+		"/home/eslider/Petprojects/wintermute/config/loader.py",
+		"/home/eslider/Petprojects/wintermute/config/models.py",
+		"/home/eslider/Petprojects/wintermute/utils/time_parser.py",
+		"/home/eslider/Petprojects/wintermute/profiles/tester.py",
+		"/home/eslider/Petprojects/wintermute/singbox/manager.py",
+		"/home/eslider/Petprojects/wintermute/daemon/main.py",
+		"/home/eslider/Petprojects/wintermute/network/iptables.py",
+		"/home/eslider/Petprojects/wintermute/__init__.py",
+		"/home/eslider/Petprojects/wintermute/README.md",
+		"/home/eslider/Petprojects/vtt/src/managers/EventBus.h",
+		"/home/eslider/Petprojects/vtt/src/gui/TokenExplorer.cpp",
+		"/home/eslider/Downloads/100surrender_chance/100%surrender chance/db/mods/100%surrender.db0",
+		"/home/eslider/Petprojects/vtt/src/game/Scene.cpp",
+		"/home/eslider/Petprojects/vtt/include/data/StorageTypes.h",
+		"/home/eslider/Petprojects/vtt/include/interfaces/IEventBus.h",
+		"/home/eslider/Petprojects/vtt/src/gui/SceneExplorer.cpp",
+		"/home/eslider/Petprojects/vtt/src/gui/SceneExplorer.h",
+		"/home/eslider/Petprojects/vtt/src/application/Application.cpp",
+		"/home/eslider/Petprojects/vtt/src/application/Application.h",
+		"/home/eslider/Petprojects/vtt/src/managers/SceneManager.cpp",
+		"/home/eslider/Petprojects/vtt/.gitignore",
+		"/home/eslider/Petprojects/vtt/src/gui/SceneEditor.cpp",
+		"/home/eslider/Petprojects/nanogui/src/example1.cpp",
+		"/home/eslider/Petprojects/vtt/src/gui/SceneEditor.h",
+		"/usr/include/nanogui/widget.h",
+		"/usr/include/nanogui/common.h",
+		"/home/eslider/Petprojects/vtt/CMakeLists.txt",
+		"/home/eslider/Petprojects/vtt/tests/CMakeLists.txt",
+		"/home/eslider/Petprojects/vtt/src/game/MapRenderer.cpp",
+		"/home/eslider/Petprojects/vtt/vtt.sublime-project",
+		"/home/eslider/Petprojects/vtt/docs/ARCHITECTURE_EN.md",
+		"/home/eslider/Petprojects/vtt/docs/ARCHITECTURE.md",
+		"/home/eslider/Petprojects/vtt/docs/ARCHITECTURE_RU.md",
+		"/usr/include/nanogui/button.h",
+		"/home/eslider/Petprojects/vtt/src/game/Scene.h",
+		"/home/eslider/Petprojects/vtt/src/game/Entity.h",
+		"/home/eslider/Petprojects/vtt/src/game/Token.h",
+		"/home/eslider/Projects/TTRPG/Fate/Oukumena/collage_prompt.txt",
+		"/home/eslider/Petprojects/vtt/tests/test_local_storage.cpp",
+		"/home/eslider/Petprojects/vtt/src/storage/LocalStorage.h",
+		"/home/eslider/Petprojects/vtt/src/storage/LocalStorage.cpp",
+		"/usr/include/sqlite3.h",
+		"/usr/include/c++/15/bits/stl_vector.h",
+		"/usr/include/nanogui/vscrollpanel.h",
+		"/usr/include/nanogui/screen.h",
+		"/usr/include/nanogui/window.h",
+		"/home/eslider/Petprojects/vtt/src/main.cpp",
+		"/usr/include/nanogui/object.h",
+		"/home/eslider/Petprojects/vtt/assets/.gitignore",
+		"/home/eslider/Petprojects/vtt/assets/maps/.gitignore",
+		"/home/eslider/Petprojects/vtt/assets/tokens/.gitignore",
+		"/home/eslider/Petprojects/vtt/assets/images/.gitignore",
+		"/home/eslider/Petprojects/vtt/build.sh",
+		"/home/eslider/Petprojects/vtt/src/game/MapRenderer.h",
+		"/home/eslider/Petprojects/vtt/src/game/GameBoard.h",
+		"/home/eslider/Petprojects/vtt/src/gui/MapWindow.cpp",
+		"/home/eslider/Petprojects/vtt/src/game/GameBoard.cpp",
+		"/home/eslider/Petprojects/vtt/src/network/NetworkManager.cpp",
+		"/home/eslider/Petprojects/vtt/src/application/NetworkManager.h",
+		"/home/eslider/Petprojects/vtt/src/storage/build.sh",
+		"/home/eslider/Petprojects/vtt/src/gui/MapWindow.h",
+		"/home/eslider/Petprojects/vtt/src/gui/MainWindow.cpp",
+		"/usr/include/nanogui/icons.h",
+		"/home/eslider/Petprojects/vtt/src/gui/ToolPanel.h",
+		"/home/eslider/Petprojects/vtt/src/gui/ToolPanel.cpp"
+	],
+	"find":
+	{
+		"height": 48.0
+	},
+	"find_in_files":
+	{
+		"height": 138.0,
+		"where_history":
+		[
+			""
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"~",
+			"Очистка завершена",
+			"silent",
+			"sleep(",
+			"cleanup()",
+			"cleanup",
+			"Очистка завершена",
+			"client =",
+			"✗",
+			"aiohttp",
+			"ProfileTester",
+			"cleanup",
+			"stop_auto_refresh",
+			"start_profile_refresh",
+			"start_auto_refresh",
+			"втообновление профилей остановлено\n",
+			"Автообновление профилей остановлено",
+			"втообновление профилей остановлено",
+			"втообновление профилей остановлено\n",
+			"test_profiles",
+			"test_real_connection",
+			"self.profile_manager",
+			"Profile",
+			"save_singbox_config",
+			"singbox_config_path",
+			"save_singbox_config",
+			"Конфигурация сохранена",
+			"create_singbox_config",
+			"tun_config",
+			"test_and_select_best",
+			"test_profiles(",
+			"Wintermute",
+			"bool = false",
+			"setup_singbox",
+			"start(",
+			"setup",
+			"test_profiles(",
+			"config.testing",
+			"config",
+			"setup_singbox",
+			"decode_b64_if_valid",
+			"start_auto_refresh",
+			"test_and_select_best",
+			"iptables",
+			"interface",
+			"iptables",
+			"singbox",
+			"NetworkConfig",
+			"type",
+			"default",
+			"setup_iptables_rules",
+			"default",
+			"/n",
+			"build",
+			"default",
+			"defaultClient",
+			"API",
+			"RawUpdater"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+			"profile_manager.Profile",
+			"\\n",
+			""
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": false,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 28.0
+	},
+	"input":
+	{
+		"height": 52.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.AI Chat":
+	{
+		"height": 360.0,
+		"history":
+		[
+		]
+	},
+	"output.LSP Log Panel":
+	{
+		"height": 148.0,
+		"history":
+		[
+		]
+	},
+	"output.SublimeLinter":
+	{
+		"height": 148.0,
+		"history":
+		[
+		]
+	},
+	"output.Terminus":
+	{
+		"height": 246.0,
+		"history":
+		[
+		]
+	},
+	"output.diagnostics":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.exec":
+	{
+		"height": 288.0,
+		"history":
+		[
+		]
+	},
+	"output.files_to_be_deleted":
+	{
+		"height": 148.0,
+		"history":
+		[
+		]
+	},
+	"output.find_results":
+	{
+		"height": 148.0,
+		"history":
+		[
+		]
+	},
+	"output.mdpopups":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.mdpopups-dummy":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.yollama":
+	{
+		"height": 148.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "wintermute.sublime-project",
+	"replace":
+	{
+		"height": 52.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 500.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 380.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+		"OPENAI_INPUT_TMP_STORAGE": "continue",
+		"lsp_show_inlay_hints": false,
+		"status_icn": false
+	},
+	"show_minimap": false,
+	"show_open_files": true,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 271.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}

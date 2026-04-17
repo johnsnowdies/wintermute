@@ -1,0 +1,63 @@
+stateDiagram-v2
+    [*] --> Stopped
+    
+    Stopped --> Initializing : systemctl start
+    Initializing --> LoadingConfig : init complete
+    
+    state LoadingConfig {
+        [*] --> ParsingYAML
+        ParsingYAML --> Validating
+        Validating --> Ready
+        Validating --> Error : invalid config
+    }
+    
+    LoadingConfig --> LoadingProfiles : config loaded
+    LoadingProfiles --> TestingProfiles : profiles loaded
+    
+    state TestingProfiles {
+        [*] --> TestingBatch
+        TestingBatch --> Sorting
+        Sorting --> SelectingBest
+        SelectingBest --> Ready
+        SelectingBest --> Error : no working profiles
+    }
+    
+    TestingProfiles --> StartingTunnel : best profile selected
+    StartingTunnel --> Running : tunnel up
+    
+    state Running {
+        [*] --> Monitoring
+        Monitoring --> Healthy : checks pass
+        Healthy --> Monitoring : continue
+        Monitoring --> Degraded : some checks fail
+        Degraded --> Monitoring : retry
+        Degraded --> Critical : all checks fail
+    }
+    
+    Critical --> SwitchingProfile : failure threshold
+    
+    state SwitchingProfile {
+        [*] --> SelectingBackup
+        SelectingBackup --> TestingBackup
+        TestingBackup --> StartingBackup
+        StartingBackup --> Success
+        StartingBackup --> Failure : cannot start
+    }
+    
+    SwitchingProfile --> Running : switch success
+    SwitchingProfile --> LoadingProfiles : switch failed
+    
+    Running --> Stopping : systemctl stop / SIGTERM
+    Stopping --> Cleanup : stopping components
+    
+    state Cleanup {
+        [*] --> StopProcesses
+        StopProcesses --> RemoveNetworkRules
+        RemoveNetworkRules --> CloseResources
+        CloseResources --> Complete
+    }
+    
+    Cleanup --> Stopped : cleanup complete
+    
+    Error --> LoadingConfig : retry
+    Error --> Stopped : fatal error

@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -Wl,--dependency-file=CMakeFiles/wintermute.dir/link.d CMakeFiles/wintermute.dir/src/main.cpp.o -o wintermute  -lstdc++fs

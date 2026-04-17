@@ -1,0 +1,119 @@
+classDiagram
+    class Application {
+        -StateMachine state_machine
+        -ConfigManager config_manager
+        -ProfileManager profile_manager
+        -ProcessManager process_manager
+        -NetworkManager network_manager
+        -HealthMonitor health_monitor
+        -EventBus event_bus
+        +run() int
+        +stop() void
+        +reload_config() bool
+        +switch_profile() bool
+        +get_status() Status
+    }
+
+    class StateMachine {
+        -State current_state
+        +transition(State new_state) bool
+        +can_transition(State from, State to) bool
+        +get_state() State
+    }
+
+    class ConfigManager {
+        -Config config
+        -string config_path
+        +load() Config
+        +save(Config) bool
+        +validate() bool
+        +watch_for_changes() void
+    }
+
+    class ProfileManager {
+        -vector~Profile~ all_profiles
+        -vector~Profile~ working_profiles
+        -ProfileCache cache
+        +load_from_sources(sources) int
+        +test_profiles() vector~Profile~
+        +select_best() Profile
+        +get_backups(count) vector~Profile~
+        +start_auto_refresh(interval) void
+    }
+
+    class ProcessManager {
+        -map~string, ChildProcess~ processes
+        +start_singbox(config) bool
+        +stop_singbox() bool
+        +restart_singbox() bool
+        +is_running() bool
+        +monitor_processes() void
+    }
+
+    class NetworkManager {
+        -vector~IptablesRule~ active_rules
+        +setup_tunnel(config) bool
+        +apply_iptables_rules(rules) bool
+        +cleanup_rules() void
+        +create_tun_interface(name) TunHandle
+    }
+
+    class HealthMonitor {
+        -vector~HealthCheck~ checks
+        -atomic~bool~ running
+        +add_check(HealthCheck) void
+        +start() void
+        +stop() void
+        +force_check() bool
+        +set_failure_callback(callback) void
+    }
+
+    class EventBus {
+        -map~EventType, vector~Handler~~ handlers
+        +subscribe(EventType, Handler) void
+        +publish(Event) void
+    }
+
+    class Profile {
+        -Protocol protocol
+        -string host
+        -uint16_t port
+        -string comment
+        -int64_t latency
+        -map~string, string~ extra
+        +get_protocol() Protocol
+        +get_latency() int64_t
+        +is_working() bool
+    }
+
+    class Config {
+        -vector~Source~ sources
+        -NetworkConfig network
+        -TestingConfig testing
+        -SelectionConfig selection
+        -CacheConfig cache
+    }
+
+    class IptablesRule {
+        -string rule
+        -bool applied
+        +apply() bool
+        +revert() bool
+        +is_applied() bool
+    }
+
+    Application "1" *-- "1" StateMachine
+    Application "1" *-- "1" ConfigManager
+    Application "1" *-- "1" ProfileManager
+    Application "1" *-- "1" ProcessManager
+    Application "1" *-- "1" NetworkManager
+    Application "1" *-- "1" HealthMonitor
+    Application "1" *-- "1" EventBus
+    
+    ProfileManager "1" *-- "many" Profile
+    ConfigManager "1" *-- "1" Config
+    NetworkManager "1" *-- "many" IptablesRule
+
+    note for Application "Главный координатор системы"
+    note for ProfileManager "Загружает, тестирует и выбирает профили"
+    note for NetworkManager "Управляет сетевыми правилами (RAII)"

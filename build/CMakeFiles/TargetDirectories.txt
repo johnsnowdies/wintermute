@@ -1,0 +1,3 @@
+/home/eslider/Petprojects/wintermute/build/CMakeFiles/wintermute.dir
+/home/eslider/Petprojects/wintermute/build/CMakeFiles/edit_cache.dir
+/home/eslider/Petprojects/wintermute/build/CMakeFiles/rebuild_cache.dir

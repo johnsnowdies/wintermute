@@ -1,0 +1,83 @@
+sequenceDiagram
+    participant User as Пользователь
+    participant CLI as Wintermute CLI
+    participant Daemon as Wintermute Daemon
+    participant ConfigMgr as ConfigManager
+    participant ProfileMgr as ProfileManager
+    participant SingboxMgr as SingboxManager
+    participant NetworkMgr as NetworkManager
+    participant HealthMon as HealthMonitor
+    participant Systemd as Systemd
+    
+    User->>Systemd: systemctl start wintermute
+    Systemd->>Daemon: Запуск процесса
+    
+    Note over Daemon: Инициализация
+    Daemon->>Daemon: drop_privileges()
+    Daemon->>ConfigMgr: config = load()
+    ConfigMgr-->>Daemon: Config object
+    
+    Note over Daemon: Загрузка профилей
+    Daemon->>ProfileMgr: load_from_sources()
+    ProfileMgr-->>ProfileMgr: Загрузка из URL
+    ProfileMgr-->>ProfileMgr: Парсинг профилей
+    ProfileMgr-->>Daemon: 15 профилей загружено
+    
+    Note over Daemon: Тестирование
+    Daemon->>ProfileMgr: test_profiles()
+    ProfileMgr-->>Daemon: Лучший: profile1 (120ms)
+    
+    Note over Daemon: Генерация конфига
+    Daemon->>Daemon: best_profile = select_best()
+    Daemon->>SingboxMgr: generate_config()
+    SingboxMgr-->>Daemon: singbox_config.json
+    
+    Note over Daemon: Запуск sing-box
+    Daemon->>SingboxMgr: start()
+    SingboxMgr-->>Daemon: PID 12345
+    
+    Note over Daemon: Настройка сети
+    Daemon->>NetworkMgr: setup_tunnel()
+    NetworkMgr-->>Daemon: Правила применены
+    
+    Note over Daemon: Запуск мониторинга
+    Daemon->>HealthMon: start()
+    HealthMon-->>Daemon: Мониторинг активен
+    
+    Daemon->>Systemd: sd_notify(READY=1)
+    
+    Note over Daemon: Основной цикл
+    loop Каждую секунду
+        Daemon->>HealthMon: get_status()
+        HealthMon-->>Daemon: status = OK
+        Daemon->>SingboxMgr: is_running()
+        SingboxMgr-->>Daemon: true
+        Daemon->>Systemd: sd_notify(WATCHDOG=1)
+    end
+    
+    User->>CLI: wintermute-cli status
+    CLI->>Daemon: IPC запрос
+    Daemon-->>CLI: JSON статус
+    CLI-->>User: Туннель активен
+    
+    HealthMon->>HealthMon: Проверка не удалась (1/3)
+    HealthMon->>HealthMon: Проверка не удалась (2/3)
+    HealthMon->>HealthMon: Проверка не удалась (3/3)
+    HealthMon->>Daemon: callback: tunnel_failure()
+    
+    Daemon->>SingboxMgr: stop()
+    SingboxMgr-->>Daemon: Остановлен
+    Daemon->>ProfileMgr: get_backup_profiles()
+    ProfileMgr-->>Daemon: [profile2, profile3]
+    
+    loop Для каждого резервного
+        Daemon->>ProfileMgr: test_profile()
+        ProfileMgr-->>Daemon: 180ms
+        Daemon->>SingboxMgr: restart_with_profile()
+        SingboxMgr-->>Daemon: Успешно
+        Daemon->>HealthMon: reset()
+        Daemon->>Systemd: sd_notify(STATUS)
+        break
+    end
+    
+    Daemon->>Daemon: state = Running

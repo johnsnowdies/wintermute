@@ -1,0 +1,47 @@
+	{
+	"cmake": {
+		"build_folder": "$folder/build",
+	},
+	"folders": [
+		{
+			"path": "/home/eslider/Petprojects/wintermute_python",
+		},
+	],
+	"build_systems":
+	[
+		{
+			"config": "Default",
+			"env":
+			{
+			},
+			"generator": "Unix Makefiles",
+			"name": "Default",
+			"target": "cmake_build",
+			"variants":
+			[
+				{
+					"build_target": "wintermute",
+					"name": "wintermute",
+				},
+				{
+					"artifact": "wintermute",
+					"build_target": "wintermute",
+					"name": "Run: wintermute",
+					"target": "cmake_run",
+				},
+				{
+					"artifact": "wintermute",
+					"build_target": "wintermute",
+					"debug": true,
+					"name": "Run under GDB: wintermute",
+					"target": "cmake_run",
+				},
+				{
+					"name": "ctest",
+					"target": "ctest_run",
+				}
+			],
+			"working_dir": "$folder/build",
+		},
+	],
+}
